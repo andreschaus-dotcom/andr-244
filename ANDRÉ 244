@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>André 244 - Grau de Moto</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#111;
+    color:#fff;
+}
+
+header{
+    background:#c00000;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    max-width:1000px;
+    margin:30px auto;
+    padding:20px;
+}
+
+img{
+    width:100%;
+    border-radius:12px;
+    margin:20px 0;
+}
+
+.card{
+    background:#1d1d1d;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:30px;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>ANDRÉ 244</h1>
+<p>Blog sobre motos e o universo do grau.</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>O que é o Grau de Moto?</h2>
+
+<img src="https://i.pinimg.com/originals/93/06/4a/93064a03bf9072fd1b755f8d9881d437.jpg">
+
+<p>
+O grau é uma manobra em que a motocicleta levanta a roda dianteira. É uma prática que exige muita habilidade, treinamento e equipamentos de proteção. Para evitar riscos, deve ser realizada somente em locais apropriados e autorizados, nunca em vias públicas.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Equipamentos</h2>
+
+<img src="https://d2hk32cswy6zx7.cloudfront.net/89dbdb443d500f29217555f55f5312d8/v2_cdad9ec0-98cb-45a3-be37-1ccc9c8392e2.jpg">
+
+<ul>
+<li>🪖 Capacete</li>
+<li>🧤 Luvas</li>
+<li>🥾 Botas</li>
+<li>🦺 Jaqueta de proteção</li>
+<li>👖 Calça resistente</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>André 244</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuNycFzRabbF_OiiWfvlkHPgjMAX3Wft4fjOaRxzjQIg&s=10">
+
+<p>
+Bem-vindo ao blog André 244! Aqui você encontra conteúdos sobre motos, personalização, encontros e curiosidades do universo das duas rodas.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 - André 244
+</footer>
+
+</body>
+</html>
